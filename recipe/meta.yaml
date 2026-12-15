@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.security.identity
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4fb312193ece2120709ec0c380f0ef26add65d2fcc35a70e1bed4eea918e3ccb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
